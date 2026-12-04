@@ -1,0 +1,20 @@
+{
+  "name": "pyfarmhash",
+  "package": "pyfarmhash",
+  "version": "1.0.0",
+  "title": "مكتبة pyfarmhash — مكتبة farmhash للغة APL للغة APL",
+  "description": "مكتبة farmhash للغة APL. كلمات عربية للغة APL تلف حزمة farmhash.",
+  "entry": "pyfarmhash_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyfarmhash"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyfarmhash"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyfarmhash"
+}
